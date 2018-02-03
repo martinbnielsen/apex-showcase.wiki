@@ -10,3 +10,8 @@ https://apex.oracle.com/pls/apex/f?p=103428:1:108530940327885::NO:::
 * Cloud
 * Skalering
 * High quality pipeline (CI,CD)
+  * Code quality check
+  * APEXSplit and code versioning
+  * Unit testing business logic
+  * Behavoir driven user interface testing
+  * Stress/Load testing
